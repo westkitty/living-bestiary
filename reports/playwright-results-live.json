@@ -1,0 +1,201 @@
+{
+  "base": "https://westkitty.github.io/living-bestiary/",
+  "runs": [
+    {
+      "name": "desktop-1440x900",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "reduced": false,
+      "entries": 12,
+      "citationsPerEntry": [
+        2,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        4,
+        3,
+        3,
+        2,
+        2
+      ],
+      "motionOffAtStart": false,
+      "frames": {
+        "count": 556,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "over50ms": 0
+      },
+      "scrollFrameUpdates": 115,
+      "revealSeen": [
+        82,
+        82
+      ],
+      "dropcapsBloomed": 12,
+      "pChanged": {
+        "before": "",
+        "after": "1.0000"
+      },
+      "margTransforms": [
+        "matrix(1, 0, 0, 1, 0, 260)",
+        "matrix(0.939693, 0.34202, -0.34202, 0.939693, 0, 220)",
+        "matrix(0.992546, 0.121869, -0.121869, 0.992546, 35, 180)",
+        "matrix(1, 0, 0, 1, -9.65831, 240)"
+      ],
+      "overflowX": {
+        "scrollWidth": 1440,
+        "clientWidth": 1440
+      },
+      "horizontalOverflow": false,
+      "bodyFontPx": 20.4,
+      "minCaptionFontPx": 15.912,
+      "imagesBroken": [],
+      "modernLabels": 12,
+      "toggle": {
+        "before": "true",
+        "after": "false",
+        "htmlMotionOff": true,
+        "margTransformWhenOff": "none"
+      },
+      "toggleBack": "true",
+      "consoleErrors": [],
+      "failedRequests": [],
+      "pass": true
+    },
+    {
+      "name": "phone-390x844",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "reduced": false,
+      "entries": 12,
+      "citationsPerEntry": [
+        2,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        4,
+        3,
+        3,
+        2,
+        2
+      ],
+      "motionOffAtStart": false,
+      "frames": {
+        "count": 580,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "over50ms": 4
+      },
+      "scrollFrameUpdates": 124,
+      "revealSeen": [
+        82,
+        82
+      ],
+      "dropcapsBloomed": 12,
+      "pChanged": {
+        "before": "",
+        "after": "1.0000"
+      },
+      "margTransforms": [
+        "matrix(1, 0, 0, 1, 0, 20.8)",
+        "matrix(0.939693, 0.34202, -0.34202, 0.939693, 0, 17.6)",
+        "matrix(0.992546, 0.121869, -0.121869, 0.992546, 35, 14.4)",
+        "matrix(1, 0, 0, 1, -9.65831, 19.2)"
+      ],
+      "overflowX": {
+        "scrollWidth": 390,
+        "clientWidth": 390
+      },
+      "horizontalOverflow": false,
+      "bodyFontPx": 18,
+      "minCaptionFontPx": 14.04,
+      "imagesBroken": [],
+      "modernLabels": 12,
+      "toggle": {
+        "before": "true",
+        "after": "false",
+        "htmlMotionOff": true,
+        "margTransformWhenOff": "none"
+      },
+      "toggleBack": "true",
+      "consoleErrors": [],
+      "failedRequests": [],
+      "pass": true
+    },
+    {
+      "name": "phone-390x844-reduced-motion",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "reduced": true,
+      "entries": 12,
+      "citationsPerEntry": [
+        2,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        4,
+        3,
+        3,
+        2,
+        2
+      ],
+      "motionOffAtStart": true,
+      "frames": {
+        "count": 420,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "over50ms": 3
+      },
+      "scrollFrameUpdates": 124,
+      "revealSeen": [
+        82,
+        82
+      ],
+      "dropcapsBloomed": 12,
+      "pChanged": {
+        "before": "",
+        "after": ""
+      },
+      "margTransforms": [
+        "none",
+        "none",
+        "none",
+        "none"
+      ],
+      "overflowX": {
+        "scrollWidth": 390,
+        "clientWidth": 390
+      },
+      "horizontalOverflow": false,
+      "bodyFontPx": 18,
+      "minCaptionFontPx": 14.04,
+      "imagesBroken": [],
+      "modernLabels": 12,
+      "toggle": {
+        "before": "false",
+        "after": "true",
+        "htmlMotionOff": false,
+        "margTransformWhenOff": "matrix(1, 0, 0, 1, 0, 5.46832)"
+      },
+      "toggleBack": "false",
+      "consoleErrors": [],
+      "failedRequests": [],
+      "pass": true
+    }
+  ],
+  "pass": true
+}
