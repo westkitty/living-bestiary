@@ -1,0 +1,495 @@
+{
+  "summary": {
+    "checkedAt": "2026-12-02T07:26:17.159Z",
+    "total": 42,
+    "ok": 40,
+    "botBlocked": 2,
+    "broken": 0
+  },
+  "perEntry": [
+    {
+      "creature": "The Bonnacon",
+      "citations": 2,
+      "workingCitations": 2
+    },
+    {
+      "creature": "The Caladrius",
+      "citations": 3,
+      "workingCitations": 3
+    },
+    {
+      "creature": "The Barnacle Goose",
+      "citations": 3,
+      "workingCitations": 3
+    },
+    {
+      "creature": "The Bishop-Fish",
+      "citations": 2,
+      "workingCitations": 2
+    },
+    {
+      "creature": "The Vegetable Lamb of Tartary",
+      "citations": 2,
+      "workingCitations": 1
+    },
+    {
+      "creature": "The Tatzelwurm",
+      "citations": 2,
+      "workingCitations": 2
+    },
+    {
+      "creature": "The Nuckelavee",
+      "citations": 2,
+      "workingCitations": 2
+    },
+    {
+      "creature": "The Ahuizotl",
+      "citations": 4,
+      "workingCitations": 4
+    },
+    {
+      "creature": "Amabie",
+      "citations": 3,
+      "workingCitations": 3
+    },
+    {
+      "creature": "Dijiang",
+      "citations": 3,
+      "workingCitations": 3
+    },
+    {
+      "creature": "The Shadhavar",
+      "citations": 2,
+      "workingCitations": 1
+    },
+    {
+      "creature": "The Lightning Bird",
+      "citations": 1,
+      "workingCitations": 1
+    }
+  ],
+  "links": [
+    {
+      "creature": "The Bonnacon",
+      "kind": "citation",
+      "label": "Aberdeen Bestiary, folio 12r: 'Of the bonnacon' (University of Aberdeen)",
+      "url": "https://www.abdn.ac.uk/bestiary/ms24/f12r",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.abdn.ac.uk/bestiary/ms24/f12r",
+      "result": "OK"
+    },
+    {
+      "creature": "The Bonnacon",
+      "kind": "citation",
+      "label": "Medieval Bestiary (D. Badke): Bonnacon, sources (Pliny, Natural History 8.16, Rackham trans.; Aelian, On Animals, book 7)",
+      "url": "https://bestiary.ca/beasts/beastsource80.htm",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://bestiary.ca/beasts/beastsource80.htm",
+      "result": "OK"
+    },
+    {
+      "creature": "The Bonnacon",
+      "kind": "image-source",
+      "label": "Bonnacon spraying hunters, Bodleian Library MS. Bodley 764, f. 16r, c. 1250",
+      "url": "https://commons.wikimedia.org/wiki/File:Medieval_miniature_book_illustration_of_Bonnacon_(bonasus_or_bonacho)_legendary_animal_expelling_caustic_feces_etc._Bodleian_Library,_MS._Bodley_764,_ca._1250,_f._16r_publicdomainreview.org.jpg",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://commons.wikimedia.org/wiki/File:Medieval_miniature_book_illustration_of_Bonnacon_(bonasus_or_bonacho)_legendary_animal_expelling_caustic_feces_etc._Bodleian_Library,_MS._Bodley_764,_ca._1250,_f._16r_publicdomainreview.org.jpg",
+      "result": "OK"
+    },
+    {
+      "creature": "The Caladrius",
+      "kind": "citation",
+      "label": "Aberdeen Bestiary, folio 56v: 'Of the caladrius' (University of Aberdeen)",
+      "url": "https://www.abdn.ac.uk/bestiary/ms24/f56v",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.abdn.ac.uk/bestiary/ms24/f56v",
+      "result": "OK"
+    },
+    {
+      "creature": "The Caladrius",
+      "kind": "citation",
+      "label": "Aberdeen Bestiary, folio 57r: the caladrius, continued",
+      "url": "https://www.abdn.ac.uk/bestiary/ms24/f57r",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.abdn.ac.uk/bestiary/ms24/f57r",
+      "result": "OK"
+    },
+    {
+      "creature": "The Caladrius",
+      "kind": "citation",
+      "label": "Medieval Bestiary (D. Badke): Caladrius, sources (Hugh of Fouilloy, De avibus 53)",
+      "url": "https://bestiary.ca/beasts/beastsource143.htm",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://bestiary.ca/beasts/beastsource143.htm",
+      "result": "OK"
+    },
+    {
+      "creature": "The Caladrius",
+      "kind": "image-source",
+      "label": "Caladrius at a sickbed, British Library Harley MS 3244 (13th-century bestiary)",
+      "url": "https://commons.wikimedia.org/wiki/File:Caladrius_Harley_3244.jpg",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://commons.wikimedia.org/wiki/File:Caladrius_Harley_3244.jpg",
+      "result": "OK"
+    },
+    {
+      "creature": "The Barnacle Goose",
+      "kind": "citation",
+      "label": "Medieval Bestiary (D. Badke): Barnacle Goose, sources (Gerald of Wales, Forester trans., 1863)",
+      "url": "https://bestiary.ca/beasts/beastsource1195.htm",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://bestiary.ca/beasts/beastsource1195.htm",
+      "result": "OK"
+    },
+    {
+      "creature": "The Barnacle Goose",
+      "kind": "citation",
+      "label": "Medieval Bestiary: Gerald of Wales texts, from The Historical Works of Giraldus Cambrensis (1863)",
+      "url": "https://bestiary.ca/prisources/pstexts1194.htm",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://bestiary.ca/prisources/pstexts1194.htm",
+      "result": "OK"
+    },
+    {
+      "creature": "The Barnacle Goose",
+      "kind": "citation",
+      "label": "TOTA archive: Gerald of Wales, The Topography of Ireland, ch. XI (public-domain 1863 translation)",
+      "url": "https://www.tota.world/article/243/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.tota.world/article/243/",
+      "result": "OK"
+    },
+    {
+      "creature": "The Barnacle Goose",
+      "kind": "linked-image",
+      "label": "Barnacle geese in a copy of Topographia Hibernica, British Library Royal MS 13 B VIII (photo on Wikimedia Commons, CC BY-SA 4.0, linked rather than embedded)",
+      "url": "https://commons.wikimedia.org/wiki/File:Topographia_Hibernica_Detail_-_British_Library_MS_13_B_VIII.jpg",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://commons.wikimedia.org/wiki/File:Topographia_Hibernica_Detail_-_British_Library_MS_13_B_VIII.jpg",
+      "result": "OK"
+    },
+    {
+      "creature": "The Bishop-Fish",
+      "kind": "citation",
+      "label": "BnF Essentiels: 'Comment naissent les monstres ?' (Rondelet and Paré on the sea bishop)",
+      "url": "https://essentiels.bnf.fr/fr/societe/environnement/9fcf6cc8-5998-4ce7-9de8-7dee05f324b6-homme-et-mer/article/64231900-f3ca-4189-9cd7-d6dfcd5f51de-comment-naissent-monstres",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://essentiels.bnf.fr/fr/societe/environnement/9fcf6cc8-5998-4ce7-9de8-7dee05f324b6-homme-et-mer/article/64231900-f3ca-4189-9cd7-d6dfcd5f51de-comment-naissent-monstres",
+      "result": "OK"
+    },
+    {
+      "creature": "The Bishop-Fish",
+      "kind": "citation",
+      "label": "Numerabilis (Université Paris Cité): Paré, Deux livres de chirurgie (1573), p. 548, 'Monstre marin, ressemblant à un Evesque'",
+      "url": "https://numerabilis.u-pariscite.fr/s/numerabilis/media/1779517",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://numerabilis.u-pariscite.fr/s/numerabilis/media/1779517",
+      "result": "OK"
+    },
+    {
+      "creature": "The Bishop-Fish",
+      "kind": "image-source",
+      "label": "\"Sea bishop\" woodcut from a 1669 German edition of Conrad Gessner's animal book",
+      "url": "https://commons.wikimedia.org/wiki/File:Sea_bishop_(1669).jpg",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://commons.wikimedia.org/wiki/File:Sea_bishop_(1669).jpg",
+      "result": "OK"
+    },
+    {
+      "creature": "The Vegetable Lamb of Tartary",
+      "kind": "citation",
+      "label": "Henry Lee, The Vegetable Lamb of Tartary: A Curious Fable of the Cotton Plant (1887), Internet Archive",
+      "url": "https://archive.org/details/cu31924023267119",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://archive.org/details/cu31924023267119",
+      "result": "OK"
+    },
+    {
+      "creature": "The Vegetable Lamb of Tartary",
+      "kind": "citation",
+      "label": "Henry Lee (1887), Project Gutenberg edition",
+      "url": "https://www.gutenberg.org/ebooks/43343",
+      "status": 503,
+      "method": "GET",
+      "final": "https://www.gutenberg.org/ebooks/43343",
+      "challenge": false,
+      "result": "BOT-BLOCKED"
+    },
+    {
+      "creature": "The Vegetable Lamb of Tartary",
+      "kind": "image-source",
+      "label": "The barometz, from Henry Lee (1887), redrawn from Johann Zahn (1696)",
+      "url": "https://commons.wikimedia.org/wiki/File:Vegetable_lamb_(Lee,_1887).jpg",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://commons.wikimedia.org/wiki/File:Vegetable_lamb_(Lee,_1887).jpg",
+      "result": "OK"
+    },
+    {
+      "creature": "The Tatzelwurm",
+      "kind": "citation",
+      "label": "Digital WPI: 'Scheuchzer's Swiss Dragon' (Ouresiphoitēs Helveticus, Leiden 1723, fig. X; Houghton Library, Harvard)",
+      "url": "https://digitalcommons.wpi.edu/summits-images/2",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://digital.wpi.edu/concern/generic_works/gq67jt695?locale=en",
+      "result": "OK"
+    },
+    {
+      "creature": "The Tatzelwurm",
+      "kind": "citation",
+      "label": "Wikipedia: Tatzelwurm (overview citing Wagner 1680, Scheuchzer 1723 and later folklorists)",
+      "url": "https://en.wikipedia.org/wiki/Tatzelwurm",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://en.wikipedia.org/wiki/Tatzelwurm",
+      "result": "OK"
+    },
+    {
+      "creature": "The Tatzelwurm",
+      "kind": "image-source",
+      "label": "An \"Alpine dragon\" with two forelegs, Scheuchzer, Ouresiphoitēs Helveticus (1723), fig. VIII",
+      "url": "https://commons.wikimedia.org/wiki/File:Scheuchzer(1723)-vol2-p390a-draco-fig-viii.jpg",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://commons.wikimedia.org/wiki/File:Scheuchzer(1723)-vol2-p390a-draco-fig-viii.jpg",
+      "result": "OK"
+    },
+    {
+      "creature": "The Nuckelavee",
+      "kind": "citation",
+      "label": "The Scottish Antiquary, or Northern Notes & Queries, vols. 5–7, Internet Archive (Dennison, pp. 130–133)",
+      "url": "https://archive.org/details/scottishantiquar57edin",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://archive.org/details/scottishantiquar57edin",
+      "result": "OK"
+    },
+    {
+      "creature": "The Nuckelavee",
+      "kind": "citation",
+      "label": "Folklore Scotland: transcription of Dennison's 'Nuckelavee'",
+      "url": "https://folklorescotland.com/nuckelavee/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://folklorescotland.com/nuckelavee/",
+      "result": "OK"
+    },
+    {
+      "creature": "The Ahuizotl",
+      "kind": "citation",
+      "label": "Digital Florentine Codex (Getty Research Institute), Book 11, folio 70v",
+      "url": "https://florentinecodex.getty.edu/en/book/11/folio/70v",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://florentinecodex.getty.edu/en/book/11/folio/70v",
+      "result": "OK"
+    },
+    {
+      "creature": "The Ahuizotl",
+      "kind": "citation",
+      "label": "Digital Florentine Codex, Book 11, folio 71r (ahuitzotl scene)",
+      "url": "https://florentinecodex.getty.edu/en/book/11/folio/71r/images/0",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://florentinecodex.getty.edu/en/book/11/folio/71r/images/0",
+      "result": "OK"
+    },
+    {
+      "creature": "The Ahuizotl",
+      "kind": "citation",
+      "label": "Visual Lexicon of Aztec Hieroglyphs: ahuitzotl (FCbk11f71r), Wired Humanities Projects",
+      "url": "https://aztecglyphs.wired-humanities.org/content/ahuitzotl-fcbk11f71r",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://aztecglyphs.wired-humanities.org/content/ahuitzotl-fcbk11f71r",
+      "result": "OK"
+    },
+    {
+      "creature": "The Ahuizotl",
+      "kind": "citation",
+      "label": "Mexicolore: The Ahuizotl",
+      "url": "https://www.mexicolore.co.uk/aztecs/aztefacts/ahuizotl",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.mexicolore.co.uk/aztecs/aztefacts/ahuizotl",
+      "result": "OK"
+    },
+    {
+      "creature": "The Ahuizotl",
+      "kind": "linked-image",
+      "label": "See the codex's own painting of the ahuitzotl at the Getty's Digital Florentine Codex (folio 71r); linked, not reproduced here",
+      "url": "https://florentinecodex.getty.edu/en/book/11/folio/71r/images/0",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://florentinecodex.getty.edu/en/book/11/folio/71r/images/0",
+      "result": "OK"
+    },
+    {
+      "creature": "Amabie",
+      "kind": "citation",
+      "label": "Kyoto University Rare Materials Digital Archive: record RB00000122",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000122",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000122",
+      "result": "OK"
+    },
+    {
+      "creature": "Amabie",
+      "kind": "citation",
+      "label": "Kyoto University: 'When reusing the image of Amabie...' (transcription, provenance, reuse terms)",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/en/item/rb00000122/explanation/amabie",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://rmda.kulib.kyoto-u.ac.jp/en/item/rb00000122/explanation/amabie",
+      "result": "OK"
+    },
+    {
+      "creature": "Amabie",
+      "kind": "citation",
+      "label": "Koten Library: modern Japanese reading of the Amabie sheet",
+      "url": "https://kotenlibrary.jp/komonjo-yomou/amabie/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://kotenlibrary.jp/komonjo-yomou/amabie/",
+      "result": "OK"
+    },
+    {
+      "creature": "Amabie",
+      "kind": "image-source",
+      "label": "『肥後国海中の怪(アマビエの図)』(京都大学附属図書館所蔵), 1846 (resized)",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000122",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000122",
+      "result": "OK"
+    },
+    {
+      "creature": "Dijiang",
+      "kind": "citation",
+      "label": "Wikisource (Chinese): 山海經/西山經, Shanhaijing, Western Mountains, with commentary",
+      "url": "https://zh.wikisource.org/wiki/%E5%B1%B1%E6%B5%B7%E7%B6%93/%E8%A5%BF%E5%B1%B1%E7%B6%93",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://zh.wikisource.org/wiki/%E5%B1%B1%E6%B5%B7%E7%B6%93/%E8%A5%BF%E5%B1%B1%E7%B6%93",
+      "result": "OK"
+    },
+    {
+      "creature": "Dijiang",
+      "kind": "citation",
+      "label": "Wikisource (Chinese): 山海經 (Siku Quanshu edition, 'Jin, Guo Pu commentary')",
+      "url": "https://zh.wikisource.org/wiki/%E5%B1%B1%E6%B5%B7%E7%B6%93",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://zh.wikisource.org/wiki/%E5%B1%B1%E6%B5%B7%E7%B6%93",
+      "result": "OK"
+    },
+    {
+      "creature": "Dijiang",
+      "kind": "citation",
+      "label": "Chinese Text Project: Shan Hai Jing, Xi Shan Jing (bilingual; blocks automated checks)",
+      "url": "https://ctext.org/shan-hai-jing/xi-shan-jing",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://ctext.org/shan-hai-jing/xi-shan-jing",
+      "result": "OK"
+    },
+    {
+      "creature": "Dijiang",
+      "kind": "image-source",
+      "label": "帝江神圖, Dijiang, from the imperial encyclopedia Gujin Tushu Jicheng (1700–1725)",
+      "url": "https://commons.wikimedia.org/wiki/File:Imperial_Encyclopaedia_-_Spirits_and_the_Supernatural_-_pic19_-_%E5%B8%9D%E6%B1%9F%E7%A5%9E%E5%9C%96.png",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://commons.wikimedia.org/wiki/File:Imperial_Encyclopaedia_-_Spirits_and_the_Supernatural_-_pic19_-_%E5%B8%9D%E6%B1%9F%E7%A5%9E%E5%9C%96.png",
+      "result": "OK"
+    },
+    {
+      "creature": "The Shadhavar",
+      "kind": "citation",
+      "label": "Richard Ettinghausen, The Unicorn (1950), full PDF, Smithsonian National Museum of Asian Art",
+      "url": "https://asia.si.edu/wp-content/uploads/2023/04/ettinghausen-unicorn.pdf",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://asia.si.edu/wp-content/uploads/2023/04/ettinghausen-unicorn.pdf",
+      "result": "OK"
+    },
+    {
+      "creature": "The Shadhavar",
+      "kind": "citation",
+      "label": "Smithsonian National Museum of Asian Art: The Unicorn (publication page; blocks automated checks)",
+      "url": "https://asia.si.edu/research/publications/the-unicorn/",
+      "status": 403,
+      "method": "GET",
+      "final": "https://asia.si.edu/research/publications/the-unicorn/",
+      "challenge": false,
+      "result": "BOT-BLOCKED"
+    },
+    {
+      "creature": "The Shadhavar",
+      "kind": "image-source",
+      "label": "\"An Animal with One Horn (Aras)\", al-Qazwini, ʿAjāʾib al-makhlūqāt, Walters Art Museum MS W.659 (copied 1717)",
+      "url": "https://commons.wikimedia.org/wiki/File:Zakariya_ibn_Muhammad_Qazwini_-_An_Animal_with_One_Horn_Aras_-_Walters_W659106A_-_Full_Page.jpg",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://commons.wikimedia.org/wiki/File:Zakariya_ibn_Muhammad_Qazwini_-_An_Animal_with_One_Horn_Aras_-_Walters_W659106A_-_Full_Page.jpg",
+      "result": "OK"
+    },
+    {
+      "creature": "The Lightning Bird",
+      "kind": "citation",
+      "label": "Henry Callaway, The Religious System of the Amazulu (1868–70), Internet Archive",
+      "url": "https://archive.org/details/religioussystem04callgoog",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://archive.org/details/religioussystem04callgoog",
+      "result": "OK"
+    },
+    {
+      "creature": "(general)",
+      "kind": "citation",
+      "label": "The Aberdeen Bestiary project, University of Aberdeen (full facsimile and translation of MS 24)",
+      "url": "https://www.abdn.ac.uk/bestiary/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.abdn.ac.uk/bestiary/",
+      "result": "OK"
+    },
+    {
+      "creature": "(general)",
+      "kind": "citation",
+      "label": "David Badke, The Medieval Bestiary: Animals in the Middle Ages (bestiary.ca)",
+      "url": "https://bestiary.ca/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://bestiary.ca/",
+      "result": "OK"
+    },
+    {
+      "creature": "(general)",
+      "kind": "citation",
+      "label": "Getty Research Institute, Digital Florentine Codex",
+      "url": "https://florentinecodex.getty.edu/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://florentinecodex.getty.edu/",
+      "result": "OK"
+    }
+  ]
+}

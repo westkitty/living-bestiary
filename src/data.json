@@ -1,0 +1,374 @@
+{
+ "creatures": [
+  {
+   "id": "bonnacon",
+   "num": "I",
+   "name": "The Bonnacon",
+   "alt": "bonasus",
+   "culture": "Medieval European bestiaries, drawing on Roman natural history",
+   "where": "Described by Pliny the Elder (Rome, 1st century CE) as living in Paeonia, in the northern Balkans; copied into English bestiaries such as the Aberdeen Bestiary (c. 1200), which moves it to Asia.",
+   "tradition": "The bonnacon looks like a bull with a horse's mane. Its horns curl back on themselves, so they are useless in a fight. It defends itself from the other end instead: when hunters chase it, it runs and sprays burning dung behind it.",
+   "quote": "For when it turns to flee, it discharges fumes from the excrement of its belly over a distance of three acres, the heat of which sets fire to anything it touches.",
+   "quoteSrc": "Aberdeen Bestiary, Aberdeen University Library MS 24, folio 12r (English translation by the University of Aberdeen)",
+   "strange": "The distance kept growing as the story was copied. Pliny says the trail of dung can cover \"as much as three furlongs\" and scorches pursuers \"like a sort of fire\". The Roman writer Aelian tells of a similar Paeonian beast, the monops, whose fiery, acrid dung kills any hunter it lands on.",
+   "sources": [
+    {
+     "label": "Aberdeen Bestiary, folio 12r: 'Of the bonnacon' (University of Aberdeen)",
+     "url": "https://www.abdn.ac.uk/bestiary/ms24/f12r"
+    },
+    {
+     "label": "Medieval Bestiary (D. Badke): Bonnacon, sources (Pliny, Natural History 8.16, Rackham trans.; Aelian, On Animals, book 7)",
+     "url": "https://bestiary.ca/beasts/beastsource80.htm"
+    }
+   ],
+   "pd": {
+    "file": "pd/bonnacon.webp",
+    "title": "Bonnacon spraying hunters, Bodleian Library MS. Bodley 764, f. 16r, c. 1250",
+    "license": "Public domain",
+    "credit": "Bodleian Library, Oxford, via Wikimedia Commons / The Public Domain Review",
+    "page": "https://commons.wikimedia.org/wiki/File:Medieval_miniature_book_illustration_of_Bonnacon_(bonasus_or_bonacho)_legendary_animal_expelling_caustic_feces_etc._Bodleian_Library,_MS._Bodley_764,_ca._1250,_f._16r_publicdomainreview.org.jpg"
+   }
+  },
+  {
+   "id": "caladrius",
+   "num": "II",
+   "name": "The Caladrius",
+   "alt": "",
+   "culture": "Medieval European bestiaries (the Physiologus tradition)",
+   "where": "Medieval Latin bestiaries, which credit the story to Physiologus, an older Greek book of animal lore. The Aberdeen Bestiary (England, c. 1200) and Hugh of Fouilloy's 12th-century book on birds both tell it.",
+   "tradition": "The caladrius is a pure white bird kept in royal households. Bring it to a sick person and it tells you whether they will live. If it looks away, the patient will die. If it looks them in the face, it draws the sickness into itself, flies up toward the sun and burns the illness away.",
+   "quote": "If, therefore, a man's illness is fatal, the caladrius will turn its head away from the sick man as soon as it sees him, and everyone knows that the man is going to die.",
+   "quoteSrc": "Aberdeen Bestiary, Aberdeen University Library MS 24, folios 56v–57r",
+   "strange": "Its droppings were medicine too: the same entry says \"its excrement cures cataract in the eyes.\" Hugh of Fouilloy instead says it is the bird's groin that removes a cataract.",
+   "sources": [
+    {
+     "label": "Aberdeen Bestiary, folio 56v: 'Of the caladrius' (University of Aberdeen)",
+     "url": "https://www.abdn.ac.uk/bestiary/ms24/f56v"
+    },
+    {
+     "label": "Aberdeen Bestiary, folio 57r: the caladrius, continued",
+     "url": "https://www.abdn.ac.uk/bestiary/ms24/f57r"
+    },
+    {
+     "label": "Medieval Bestiary (D. Badke): Caladrius, sources (Hugh of Fouilloy, De avibus 53)",
+     "url": "https://bestiary.ca/beasts/beastsource143.htm"
+    }
+   ],
+   "pd": {
+    "file": "pd/caladrius.webp",
+    "title": "Caladrius at a sickbed, British Library Harley MS 3244 (13th-century bestiary)",
+    "license": "Public domain",
+    "credit": "British Library, via Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Caladrius_Harley_3244.jpg"
+   }
+  },
+  {
+   "id": "barnacle-goose",
+   "num": "III",
+   "name": "The Barnacle Goose",
+   "alt": "bernaca",
+   "culture": "Anglo-Norman Ireland and medieval European natural history",
+   "where": "Gerald of Wales, Topographia Hibernica (Topography of Ireland), written about 1188, soon after the Norman invasion of Ireland.",
+   "tradition": "Barnacle geese were said not to hatch from eggs. They started as gummy growths on pine logs floating in the sea, grew inside shells while hanging by their beaks from the wood, fed on the wood's juices, and finally dropped into the water or flew off once they had feathers.",
+   "quote": "I have often seen with my own eyes more than a thousand minute embryos of birds of this species on the seashore, hanging from one piece of timber, covered with shells, and already formed.",
+   "quoteSrc": "Gerald of Wales, Topographia Hibernica, Distinction I, chapter 11 (trans. Thomas Forester, 1863)",
+   "strange": "Since the birds were \"not born of flesh\", Gerald reports that in parts of Ireland \"bishops and men of religion make no scruple of eating these birds on fasting days\". He thought they were wrong to do so.",
+   "sources": [
+    {
+     "label": "Medieval Bestiary (D. Badke): Barnacle Goose, sources (Gerald of Wales, Forester trans., 1863)",
+     "url": "https://bestiary.ca/beasts/beastsource1195.htm"
+    },
+    {
+     "label": "Medieval Bestiary: Gerald of Wales texts, from The Historical Works of Giraldus Cambrensis (1863)",
+     "url": "https://bestiary.ca/prisources/pstexts1194.htm"
+    },
+    {
+     "label": "TOTA archive: Gerald of Wales, The Topography of Ireland, ch. XI (public-domain 1863 translation)",
+     "url": "https://www.tota.world/article/243/"
+    }
+   ],
+   "linkOnly": {
+    "title": "Barnacle geese in a copy of Topographia Hibernica, British Library Royal MS 13 B VIII (photo on Wikimedia Commons, CC BY-SA 4.0, linked rather than embedded)",
+    "page": "https://commons.wikimedia.org/wiki/File:Topographia_Hibernica_Detail_-_British_Library_MS_13_B_VIII.jpg"
+   }
+  },
+  {
+   "id": "bishop-fish",
+   "num": "IV",
+   "name": "The Bishop-Fish",
+   "alt": "sea bishop, évêque marin",
+   "culture": "Renaissance European natural history (Poland and the Baltic)",
+   "where": "Reported in 1531 in Poland, according to letters described by the French naturalist Guillaume Rondelet in his history of fishes (1550s). It was repeated by Conrad Gessner and by the surgeon Ambroise Paré in Des monstres et prodiges (1573).",
+   "tradition": "A sea creature shaped like a bishop in full vestments was caught and brought to the King of Poland. It made signs that it badly wanted to go back to the sea. When they took it to the shore, it threw itself straight into the water.",
+   "quote": "...l'an 1531, on avait vu ce monstre en habit d'évêque en Pologne [...] pris et porté au roi dudit pays, faisant certains signes pour montrer qu'il avait grand désir de retourner à la mer ; où étant mené se jeta incontinent dedans.",
+   "quoteTr": "\"...in the year 1531 this monster in a bishop's habit was seen in Poland [...] caught and carried to the king of that country, making certain signs to show that it had a great desire to return to the sea; and when it was taken there, it threw itself in at once.\" (Rondelet, as quoted by the BnF; our translation)",
+   "quoteSrc": "Guillaume Rondelet, quoted in the Bibliothèque nationale de France essay 'Comment naissent les monstres ?'",
+   "strange": "Rondelet said he had not seen the animal itself, only \"a portrait\" of it in Rome, which had been sent there with letters vouching for the story. Paré's 1573 woodcut is captioned \"Monstre marin, ressemblant à un Evesque, vestu de ses habits pontificaux\": a sea monster resembling a bishop, dressed in his pontifical robes.",
+   "sources": [
+    {
+     "label": "BnF Essentiels: 'Comment naissent les monstres ?' (Rondelet and Paré on the sea bishop)",
+     "url": "https://essentiels.bnf.fr/fr/societe/environnement/9fcf6cc8-5998-4ce7-9de8-7dee05f324b6-homme-et-mer/article/64231900-f3ca-4189-9cd7-d6dfcd5f51de-comment-naissent-monstres"
+    },
+    {
+     "label": "Numerabilis (Université Paris Cité): Paré, Deux livres de chirurgie (1573), p. 548, 'Monstre marin, ressemblant à un Evesque'",
+     "url": "https://numerabilis.u-pariscite.fr/s/numerabilis/media/1779517"
+    }
+   ],
+   "pd": {
+    "file": "pd/bishop-fish.webp",
+    "title": "\"Sea bishop\" woodcut from a 1669 German edition of Conrad Gessner's animal book",
+    "license": "Public domain",
+    "credit": "Conrad Gessner (after), via Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Sea_bishop_(1669).jpg"
+   }
+  },
+  {
+   "id": "vegetable-lamb",
+   "num": "V",
+   "name": "The Vegetable Lamb of Tartary",
+   "alt": "borametz",
+   "culture": "Medieval and early-modern European travel lore about Central Asia",
+   "where": "The 14th-century Travels of Sir John Mandeville place it in a kingdom called \"Caldilhe\", on the way from Cathay toward India. Later writers called it the borametz. Henry Lee collected the whole history in 1887.",
+   "tradition": "In Mandeville's version, a fruit like a gourd grows there. Cut a ripe one open and inside is a little animal of flesh, bone and blood, like a lamb without wool, and people eat both the fruit and the beast. Later tellers put the lamb on top of a stalk, joined to the plant at its navel.",
+   "quote": "...there growethe a maner of Fruyt, as though it weren Gowrdes: and whan thei ben rype men kutten hem ato, and men fynden with inne a lytylle Best, in Flesche, in Bon and Blode, as though it were a lytylle Lomb with outen Wolle.",
+   "quoteSrc": "The Travels of Sir John Mandeville, as quoted in Henry Lee, The Vegetable Lamb of Tartary (1887)",
+   "strange": "In the stalk version, the lamb grazed all the grass it could reach from its stem. When that grass was gone, the stem withered and the lamb died. Lee also reports that it was a favourite food of wolves, \"though no other carnivorous animal would attack it\", and he argued the whole fable grew out of garbled reports of the cotton plant.",
+   "sources": [
+    {
+     "label": "Henry Lee, The Vegetable Lamb of Tartary: A Curious Fable of the Cotton Plant (1887), Internet Archive",
+     "url": "https://archive.org/details/cu31924023267119"
+    },
+    {
+     "label": "Henry Lee (1887), Project Gutenberg edition",
+     "url": "https://www.gutenberg.org/ebooks/43343"
+    }
+   ],
+   "pd": {
+    "file": "pd/vegetable-lamb.webp",
+    "title": "The barometz, from Henry Lee (1887), redrawn from Johann Zahn (1696)",
+    "license": "Public domain",
+    "credit": "Henry Lee / Johann Zahn, via Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Vegetable_lamb_(Lee,_1887).jpg"
+   }
+  },
+  {
+   "id": "tatzelwurm",
+   "num": "VI",
+   "name": "The Tatzelwurm",
+   "alt": "Stollenwurm, Bergstutz",
+   "culture": "Alpine folklore (Switzerland, Austria, Bavaria)",
+   "where": "Mountain villages of the Alps. Swiss sightings of \"dragons\" were collected by Johann Jakob Wagner (1680) and printed with copperplates by the Zurich naturalist Johann Jakob Scheuchzer in 1723. The name varies by valley: Stollenwurm in Switzerland, Tatzelwurm in Bavaria, Bergstutz in parts of Austria.",
+   "tradition": "A stubby, lizard-like serpent with a cat's face, sometimes with four short legs and sometimes with only two forelegs, said to lurk in the mountains. Andreas Roduner said he met a four-legged, cat-faced \"mountain dragon\" around 1660 on the Wangserberg in the Sargans district. It reared up on its hind legs until it was as tall as a man, with bristles down its back.",
+   "quote": "",
+   "quoteSrc": "",
+   "noQuote": "We could not get a reliable copy of Scheuchzer's Latin text, so this entry paraphrases rather than quotes.",
+   "strange": "In one of the accounts Scheuchzer printed, the brothers Johannes and Thomas Tinner killed a cat-headed, legless serpent at least seven feet long. Their neighbours had been complaining that something was sucking their cows' udders, and the trouble stopped once it was dead. A history-of-mountaineering collection at WPI notes that Scheuchzer himself considered such dragon stories very dubious.",
+   "sources": [
+    {
+     "label": "Digital WPI: 'Scheuchzer's Swiss Dragon' (Ouresiphoitēs Helveticus, Leiden 1723, fig. X; Houghton Library, Harvard)",
+     "url": "https://digitalcommons.wpi.edu/summits-images/2"
+    },
+    {
+     "label": "Wikipedia: Tatzelwurm (overview citing Wagner 1680, Scheuchzer 1723 and later folklorists)",
+     "url": "https://en.wikipedia.org/wiki/Tatzelwurm"
+    }
+   ],
+   "pd": {
+    "file": "pd/tatzelwurm.webp",
+    "title": "An \"Alpine dragon\" with two forelegs, Scheuchzer, Ouresiphoitēs Helveticus (1723), fig. VIII",
+    "license": "Public domain",
+    "credit": "Johann Jakob Scheuchzer (1723), via Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Scheuchzer(1723)-vol2-p390a-draco-fig-viii.jpg"
+   }
+  },
+  {
+   "id": "nuckelavee",
+   "num": "VII",
+   "name": "The Nuckelavee",
+   "alt": "",
+   "culture": "Orkney folklore (Scotland)",
+   "where": "Orkney, recorded by the Sanday folklorist Walter Traill Dennison in 'Orkney Folklore: Sea Myths', The Scottish Antiquary, vol. V (1890–91).",
+   "tradition": "A sea demon of pure malice that came ashore riding a horse as horrible as itself. Some said horse and rider were one creature. Islanders blamed it for blighted crops, livestock falling from cliffs, epidemics and long droughts. According to Dennison, the name means \"Devil of the Sea\".",
+   "quote": "There was not a hair on the monster's body, for the very good reason that he had no skin.",
+   "quoteSrc": "W. Traill Dennison, 'Orkney Folklore: Sea Myths', The Scottish Antiquary, vol. V, p. 132",
+   "strange": "It could not stand fresh water and \"was never known to visit the land during rain.\" In the tale Dennison collected, a man named Tammas escaped by splashing it with loch water and leaping across a freshwater stream, leaving his bonnet in its grasp.",
+   "sources": [
+    {
+     "label": "The Scottish Antiquary, or Northern Notes & Queries, vols. 5–7, Internet Archive (Dennison, pp. 130–133)",
+     "url": "https://archive.org/details/scottishantiquar57edin"
+    },
+    {
+     "label": "Folklore Scotland: transcription of Dennison's 'Nuckelavee'",
+     "url": "https://folklorescotland.com/nuckelavee/"
+    }
+   ]
+  },
+  {
+   "id": "ahuizotl",
+   "num": "VIII",
+   "name": "The Ahuizotl",
+   "alt": "ahuitzotl",
+   "culture": "Nahua (Aztec) tradition, Central Mexico",
+   "where": "Book 11 ('Earthly Things') of the Florentine Codex, completed in 1577 by Bernardino de Sahagún working with Nahua scholars, in Nahuatl and Spanish.",
+   "tradition": "A small, sleek, black water animal like a little dog, with pointed ears, paws like a monkey's or a raccoon's, and a long tail that ends in a human hand. It lives in watery caves and deep springs. When someone comes to the edge, it grabs them with the tail-hand and drags them down to drown.",
+   "quote": "And its tail is provided with a hand at the end; just like a human hand is the point of its tail.",
+   "quoteSrc": "Florentine Codex, Book 11, trans. Arthur J. O. Anderson and Charles E. Dibble",
+   "strange": "Bodies recovered after an ahuizotl drowning were said to come back without eyes, teeth or nails, though the skin was unbroken. If it had caught no one for a while, it lured people by crying like a small child. The codex also tells of a woman who caught one in a water jar and took it to show the lords.",
+   "sources": [
+    {
+     "label": "Digital Florentine Codex (Getty Research Institute), Book 11, folio 70v",
+     "url": "https://florentinecodex.getty.edu/en/book/11/folio/70v"
+    },
+    {
+     "label": "Digital Florentine Codex, Book 11, folio 71r (ahuitzotl scene)",
+     "url": "https://florentinecodex.getty.edu/en/book/11/folio/71r/images/0"
+    },
+    {
+     "label": "Visual Lexicon of Aztec Hieroglyphs: ahuitzotl (FCbk11f71r), Wired Humanities Projects",
+     "url": "https://aztecglyphs.wired-humanities.org/content/ahuitzotl-fcbk11f71r"
+    },
+    {
+     "label": "Mexicolore: The Ahuizotl",
+     "url": "https://www.mexicolore.co.uk/aztecs/aztefacts/ahuizotl"
+    }
+   ],
+   "linkOnly": {
+    "title": "See the codex's own painting of the ahuitzotl at the Getty's Digital Florentine Codex (folio 71r); linked, not reproduced here",
+    "page": "https://florentinecodex.getty.edu/en/book/11/folio/71r/images/0"
+   }
+  },
+  {
+   "id": "amabie",
+   "num": "IX",
+   "name": "Amabie",
+   "alt": "アマビヱ",
+   "culture": "Japan, late Edo period",
+   "where": "A single woodblock broadsheet (kawaraban) dated the middle of the fourth month of Kōka 3 (1846), reporting events in the sea off Higo Province (modern Kumamoto). Held by the Main Library, Kyoto University.",
+   "tradition": "Every night something shone in the sea off Higo. When a local official went to look, a creature like the one in the picture rose from the water. It named itself Amabie, foretold six years of good harvests and a spreading sickness, told people to copy its picture, and went back into the sea.",
+   "quote": "私ハ海中ニ住アマビヱト申者也 當年より六ヶ年之間諸国豊作也 併病流行 早々私ヲ写シ人々ニ見セ候得",
+   "quoteTr": "\"I live in the sea and am called Amabie. For six years from this year every province will have good harvests. But sickness will spread. Quickly copy my likeness and show it to people.\" (our translation of the library's transcription)",
+   "quoteSrc": "Higo no kuni kaichū no kai (Amabie no zu), 1846; transcription by Kyoto University Library",
+   "strange": "Amabie gives no ritual and promises no cure. Its only instruction is to copy its picture and pass it around, which is exactly what the broadsheet does. The sheet came to the library in 1942 with a collection of newspapers bought from a former journalist of the Osaka Shimbun.",
+   "sources": [
+    {
+     "label": "Kyoto University Rare Materials Digital Archive: record RB00000122",
+     "url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000122"
+    },
+    {
+     "label": "Kyoto University: 'When reusing the image of Amabie...' (transcription, provenance, reuse terms)",
+     "url": "https://rmda.kulib.kyoto-u.ac.jp/en/item/rb00000122/explanation/amabie"
+    },
+    {
+     "label": "Koten Library: modern Japanese reading of the Amabie sheet",
+     "url": "https://kotenlibrary.jp/komonjo-yomou/amabie/"
+    }
+   ],
+   "pd": {
+    "file": "pd/amabie.webp",
+    "title": "『肥後国海中の怪(アマビエの図)』(京都大学附属図書館所蔵), 1846 (resized)",
+    "license": "Kyoto University Library open-access terms (free reuse with credit and link; changes must be noted: resized)",
+    "credit": "Photograph courtesy of the Main Library, Kyoto University: Amabie",
+    "page": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000122"
+   }
+  },
+  {
+   "id": "dijiang",
+   "num": "X",
+   "name": "Dijiang",
+   "alt": "帝江",
+   "culture": "Ancient China",
+   "where": "The Shanhaijing (Classic of Mountains and Seas), in the Western Mountains chapter (西山經). It is an ancient geography of strange places, gods and beasts, transmitted with the commentary of Guo Pu of the Jin dynasty.",
+   "tradition": "On Mount Tian, rich in gold and jade, lives a god shaped like a yellow sack and glowing red like cinnabar fire. It has six feet and four wings, and its body is a formless blur with no face or eyes. Even so, it knows how to sing and dance.",
+   "quote": "有神焉，其狀如黃囊，赤如丹火，六足四翼，渾敦無面目，是識歌舞，實為帝江也。",
+   "quoteTr": "\"There is a god here, shaped like a yellow sack, red as cinnabar fire, with six feet and four wings. It is a formless blur, without face or eyes, yet it knows song and dance. It is in truth Dijiang.\" (our translation)",
+   "quoteSrc": "Shanhaijing, Xishan jing (Wikisource text with Guo Pu's commentary)",
+   "strange": "The commentary printed with the text links this faceless god to a parable in the Zhuangzi. In it, Hundun (混沌), the faceless emperor of the centre, died after Shu and Hu bored the seven openings of a face into him.",
+   "sources": [
+    {
+     "label": "Wikisource (Chinese): 山海經/西山經, Shanhaijing, Western Mountains, with commentary",
+     "url": "https://zh.wikisource.org/wiki/%E5%B1%B1%E6%B5%B7%E7%B6%93/%E8%A5%BF%E5%B1%B1%E7%B6%93"
+    },
+    {
+     "label": "Wikisource (Chinese): 山海經 (Siku Quanshu edition, 'Jin, Guo Pu commentary')",
+     "url": "https://zh.wikisource.org/wiki/%E5%B1%B1%E6%B5%B7%E7%B6%93"
+    },
+    {
+     "label": "Chinese Text Project: Shan Hai Jing, Xi Shan Jing (bilingual; blocks automated checks)",
+     "url": "https://ctext.org/shan-hai-jing/xi-shan-jing"
+    }
+   ],
+   "pd": {
+    "file": "pd/dijiang.webp",
+    "title": "帝江神圖, Dijiang, from the imperial encyclopedia Gujin Tushu Jicheng (1700–1725)",
+    "license": "Public domain",
+    "credit": "Gujin Tushu Jicheng (ed. Chen Menglei), via Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Imperial_Encyclopaedia_-_Spirits_and_the_Supernatural_-_pic19_-_%E5%B8%9D%E6%B1%9F%E7%A5%9E%E5%9C%96.png"
+   }
+  },
+  {
+   "id": "shadhavar",
+   "num": "XI",
+   "name": "The Shadhavar",
+   "alt": "shādhahvār, aras",
+   "culture": "Medieval Islamic natural history (Arabic and Persian)",
+   "where": "Described by Zakariya al-Qazwini (13th century) in his 'Wonders of Creation' (ʿAjāʾib al-makhlūqāt) as living in the remotest regions of Rūm. Richard Ettinghausen traced its history in The Unicorn (Freer Gallery of Art, 1950).",
+   "tradition": "A one-horned, antelope-like animal whose horn has hollow branches. When the wind blows through them, the horn plays like a flute, and the music is so lovely that other animals gather to listen.",
+   "quote": "On its single horn are said to be 42 hollow branches. They form a kind of Aeolian flute because the wind produces cheerful or plaintive sounds when passing through them.",
+   "quoteSrc": "Richard Ettinghausen, The Unicorn (Freer Gallery of Art Occasional Papers 1.3, 1950), pp. 64–65, summarising al-Qazwini",
+   "strange": "Each writer made it stranger. Al-Damiri raised the number of branches from 42 to 72. Al-Mustawfi turned the gentle musician into a fierce carnivore that eats the animals drawn in by its song. Ettinghausen traces the tale back to writings attributed to Jabir ibn Hayyan around 900 CE.",
+   "sources": [
+    {
+     "label": "Richard Ettinghausen, The Unicorn (1950), full PDF, Smithsonian National Museum of Asian Art",
+     "url": "https://asia.si.edu/wp-content/uploads/2023/04/ettinghausen-unicorn.pdf"
+    },
+    {
+     "label": "Smithsonian National Museum of Asian Art: The Unicorn (publication page; blocks automated checks)",
+     "url": "https://asia.si.edu/research/publications/the-unicorn/"
+    }
+   ],
+   "pd": {
+    "file": "pd/shadhavar.webp",
+    "title": "\"An Animal with One Horn (Aras)\", al-Qazwini, ʿAjāʾib al-makhlūqāt, Walters Art Museum MS W.659 (copied 1717)",
+    "license": "Public domain (Walters Art Museum open access)",
+    "credit": "Walters Art Museum, Baltimore, via Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Zakariya_ibn_Muhammad_Qazwini_-_An_Animal_with_One_Horn_Aras_-_Walters_W659106A_-_Full_Page.jpg"
+   }
+  },
+  {
+   "id": "lightning-bird",
+   "num": "XII",
+   "name": "The Lightning Bird",
+   "alt": "inyoni yezulu, 'bird of heaven'",
+   "culture": "Zulu tradition, southern Africa",
+   "where": "Recorded in the 1860s in Natal by Henry Callaway, who printed Zulu speakers' own words with English translations in The Religious System of the Amazulu (1868–70).",
+   "tradition": "The \"bird of heaven\" comes down from the sky when lightning strikes the earth and is found near the place that was struck. The heaven-doctors set out a large vessel of medicine-mixed amasi (soured milk) by a hilltop pool to draw the lightning there. When the bird comes down, the doctor rushes forward and kills it.",
+   "quote": "It is said to have a red bill, red legs, and a short red tail like fire; its feathers are bright and dazzling, and it is very fat.",
+   "quoteSrc": "Henry Callaway, The Religious System of the Amazulu (1868–70), p. 119, note 80 (in the section on the Lord of Heaven)",
+   "strange": "The bird's fat was boiled down and used by heaven-doctors to anoint their lightning-rods, so they could \"act on the heavens without injury to themselves.\" Callaway adds that a few years earlier, peacock feathers had sold \"at a great price\" in Natal because people took them for the lightning bird's feathers.",
+   "sources": [
+    {
+     "label": "Henry Callaway, The Religious System of the Amazulu (1868–70), Internet Archive",
+     "url": "https://archive.org/details/religioussystem04callgoog"
+    },
+    {
+     "label": "Henry Callaway, The Religious System of the Amazulu, second Internet Archive scan (Harvard copy)",
+     "url": "https://archive.org/details/religioussystem00callgoog"
+    }
+   ]
+  }
+ ],
+ "general": [
+  {
+   "label": "The Aberdeen Bestiary project, University of Aberdeen (full facsimile and translation of MS 24)",
+   "url": "https://www.abdn.ac.uk/bestiary/"
+  },
+  {
+   "label": "David Badke, The Medieval Bestiary: Animals in the Middle Ages (bestiary.ca)",
+   "url": "https://bestiary.ca/"
+  },
+  {
+   "label": "Getty Research Institute, Digital Florentine Codex",
+   "url": "https://florentinecodex.getty.edu/"
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+{ "name": "living-bestiary", "private": true, "type": "module",
+  "scripts": { "build": "node src/build.mjs", "test": "node tests/site-test.mjs", "links": "node tests/check-links.mjs" },
+  "devDependencies": { "playwright": "1.65.1" } }
